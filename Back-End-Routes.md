@@ -1,9 +1,3 @@
-# AirDnd - AirBnB Clone
-
-## Database Schema Design
-
-## API Documentation
-
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
